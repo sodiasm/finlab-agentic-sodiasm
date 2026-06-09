@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+
+# Data files (large, build locally)
+data/
+
+# Experiment outputs (generated)
+experiments/
+
+# Virtual environments
+.venv*/
+venv/
+
+# OS
+.DS_Store
+*.swp
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
